@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://plymouthplumbingmn.com/sitemap.xml
